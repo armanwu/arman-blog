@@ -122,6 +122,7 @@ description = "Selected academic publications, peer-reviewed journal contributio
 
 ### 2026
 
+- <span class="category-pill tag-sky">Computation & Generative AI</span> UPJ: Arsitektur Algoritmik: Eksplorasi dan Evolusi Geometri melalui Algoritma Generatif — December 4, 2026
 - <span class="category-pill tag-teal">Architecture & BIM</span> UNIKOM: Kepastian di Ruang Rancang: Mengurai Kompleksitas Rekayasa Sebelum Terwujud — October 26, 2026
 - <span class="category-pill tag-teal">Architecture & BIM</span> NSIxInkindo: Digital in Action: What Works, What Doesn't, and What's Next — September 24, 2026
 - <span class="category-pill tag-teal">Architecture & BIM</span> COBIMPACS: Human-Centric BIM: Nilai BIM pada Tahap Desain dari Perspektif Perencana — April 25, 2026
